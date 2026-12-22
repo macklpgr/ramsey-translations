@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the preprint and identify the version of the accompanying checks."
+title: "Gaussian translations in the diagonal Ramsey descent"
+authors:
+  - family-names: Grenfell
+    given-names: Mack
+    orcid: "https://orcid.org/0009-0009-6690-5121"
+version: "1"
+date-released: "2026-12-22"
+repository-code: "https://github.com/macklpgr/ramsey-translations"
+url: "https://github.com/macklpgr/ramsey-translations/releases/tag/v1"

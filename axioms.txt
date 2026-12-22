@@ -1,0 +1,4 @@
+'Diagonal.checked' does not depend on any axioms
+'Diagonal.budget' depends on axioms: [propext, Quot.sound]
+'Diagonal.translated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Diagonal.baseline' depends on axioms: [propext, Classical.choice, Quot.sound]

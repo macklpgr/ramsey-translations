@@ -1,0 +1,12 @@
+rejected extreme split multiplier
+rejected moment range reset
+rejected increasing opposite coefficient
+rejected coefficient outside likelihood proof
+rejected missing final mixture endpoint
+rejected reversed mixture order
+rejected oversized first mixture interval
+rejected one multiplier for impossible strip
+rejected variance outside Gaussian minimum proof
+rejected gap in degree cover
+rejected exponent below budget
+all mutation tests passed

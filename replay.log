@@ -1,0 +1,62 @@
+rejected extreme split multiplier
+rejected moment range reset
+rejected increasing opposite coefficient
+rejected coefficient outside likelihood proof
+rejected missing final mixture endpoint
+rejected reversed mixture order
+rejected oversized first mixture interval
+rejected one multiplier for impossible strip
+rejected variance outside Gaussian minimum proof
+rejected gap in degree cover
+rejected exponent below budget
+all mutation tests passed
+scalar mark boxes 2149
+verified degree family 0 [500000, 502000] boxes so far 107
+verified degree family 1 [502000, 504000] boxes so far 238
+verified degree family 2 [504000, 506000] boxes so far 398
+verified degree family 3 [506000, 507000] boxes so far 557
+verified degree family 4 [507000, 508000] boxes so far 711
+verified degree family 5 [508000, 509000] boxes so far 879
+verified degree family 6 [509000, 510000] boxes so far 1151
+verified degree family 7 [510000, 512000] boxes so far 1423
+verified degree family 8 [512000, 514000] boxes so far 1572
+verified degree family 9 [514000, 516000] boxes so far 1686
+verified degree family 10 [516000, 518000] boxes so far 1781
+verified degree family 11 [518000, 520000] boxes so far 1884
+verified degree family 12 [520000, 522000] boxes so far 1946
+verified degree family 13 [522000, 524000] boxes so far 1988
+verified degree family 14 [524000, 526000] boxes so far 2025
+verified degree family 15 [526000, 528000] boxes so far 2058
+verified degree family 16 [528000, 530000] boxes so far 2087
+verified degree family 17 [530000, 535000] boxes so far 2114
+verified degree family 18 [535000, 540000] boxes so far 2138
+verified degree family 19 [540000, 548000] boxes so far 2160
+{'boxes': 2160, 'no loss': 17280, 'common colour': 33768, 'bands': 4221, 'single shifted': 146, 'tilted norm': 13648, 'norm bands': 1706, 'mixture endpoint': 17543, 'common mixture': 21648}
+min local margins {'no loss': 2.253745e-07, 'common colour': 2.080084e-07, 'single shifted': 0.0001106660716, 'tilted norm': 3.008875e-07, 'mixture endpoint': 3.51202e-08, 'common mixture': 3.14136e-08}
+{'budget slack': 368, 'new intervals': 85, 'old scalar gap': 25, 'selector extension': 27, 'sharp Gaussian extension': 38}
+{'budget slack': 5.185352415645149e-07, 'old scalar gap': 1.420161e-06}
+knot 57 356484279913 356484279913
+knot 60 367436157950 365380000000
+knot 64 381454220514 376960000000
+knot 68 394850860722 388250000000
+knot 71 404491152432 396500000000
+knot 74 409646420192 404300000000
+knot 78 416578084537 414450000000
+knot 81 422158666616 422158666616
+159 reductions, 1410 scaled, 233 global, 265 paired
+55947 intervals, 111894 endpoint checks, least bank margin 3.300920073645704e-07
+second profile, selected knots
+90 442484480073 442082000000
+94 450513116231 450159000000
+97 456634516496 456300000000
+100 462648696626 462387000000
+104 470145586316 469950000000
+110 480848295689 480791000000
+118 494039493118 493805000000
+119 495586148002 495349000000
+log bound 1092291 /1000000, base strictly below 29810960 /10000000
+{'budget slack': 5075, 'new intervals': 1230, 'old scalar gap': 223, 'selector extension': 951, 'sharp Gaussian extension': 40}
+{'budget slack': 6.987751833520889e-09, 'old scalar gap': 7.1485e-08}
+central families 20 outer families 4
+new budgets 47 slack 1.1670024505014276e-07
+conditional log bound 1087240 /1000000, base strictly below 29660764 /10000000
